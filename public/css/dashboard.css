@@ -1,0 +1,173 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #081229, #14213d);
+    min-height: 100vh;
+    color: white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 75px;
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    z-index: 1;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+.profile-container {
+    position: relative;
+}
+
+.profile-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #38bdf8;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    font-size: 22px;
+    color: white;
+
+    transition: 0.3s;
+}
+
+.profile-icon:hover {
+    transform: scale(1.05);
+}
+
+/* DROPDOWN */
+
+.dropdown {
+    position: absolute;
+    top: 75px;
+    right: 20px;
+
+    width: 300px;
+
+    background: white;
+    color: black;
+
+    border-radius: 18px;
+    padding: 25px;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-10px);
+    transition: all 0.3s ease;
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.dropdown.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+.user-info {
+    margin-bottom: 20px;
+}
+
+.user-info h3 {
+    margin-bottom: 10px;
+    color: #0f172a;
+}
+
+.user-info i, .user-info p {
+    margin: 8px 0;
+    color: #475569;
+    font-size: 15px;
+}
+
+.btn-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.edit-btn {
+    background: #38bdf8;
+    color: white;
+}
+
+.logout-btn {
+    background: #f59e0b;
+    color: white;
+}
+
+.delete-btn {
+    background: #ef4444;
+    color: white;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+
+.main {
+    padding: 50px;
+    margin-top: 80px;
+}
+
+.welcome-card {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+
+    padding: 40px;
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+}
+
+.welcome-card h1 {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.welcome-card p {
+    color: #cbd5e1;
+    line-height: 1.7;
+    font-size: 17px;
+}

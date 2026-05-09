@@ -1,0 +1,136 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #0f172a, #1e293b);
+}
+
+.container {
+    width: 850px;
+    height: 520px;
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.3);
+}
+
+/* LEFT SIDE */
+
+.left {
+    width: 50%;
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 40px;
+    text-align: center;
+}
+
+.left h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.left p {
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+/* RIGHT SIDE */
+
+.right {
+    width: 50%;
+    padding: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.right h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #0f172a;
+    font-size: 32px;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #38bdf8;
+    box-shadow: 0 0 8px rgba(56, 189, 248, 0.3);
+}
+
+.btn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    background: #38bdf8;
+    color: black;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0ea5e9;
+    transform: translateY(-2px);
+}
+
+.bottom-text {
+    text-align: center;
+    margin-top: 20px;
+    color: #64748b;
+}
+
+.bottom-text a {
+    color: #0ea5e9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+@media(max-width: 768px) {
+
+    .container {
+        width: 95%;
+        height: auto;
+        flex-direction: column;
+    }
+
+    .left,
+    .right {
+        width: 100%;
+    }
+
+    .left {
+        padding: 30px;
+    }
+
+    .right {
+        padding: 35px;
+    }
+}

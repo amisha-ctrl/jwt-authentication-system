@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="./assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" />
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Authenticator
+        </div>
+
+        <div class="profile-container">
+
+            <div class="profile-icon" id="profileIcon">
+                <i class="fa-solid fa-user"></i>
+            </div>
+
+            <!-- DROPDOWN -->
+
+            <div class="dropdown" id="dropdown">
+
+                <div class="user-info">
+
+                    <h3 id="userName"></h3>
+
+                    <div style="display: flex; align-items: center; gap: 5px;"><i class="fa-solid fa-envelope"></i><p id="userEmail"></p></div>
+
+                    <div style="display: flex; align-items: center; gap: 5px;"><i class="fa-solid fa-location-dot"></i><p id="userLocation"></p>&nbsp;<div onclick="refreshLocation()" style="display: flex; justify-content: center; align-items: center; padding: 5px; border-radius: 3px; cursor: pointer; background: #081229;"><i class="fa-solid fa-arrow-rotate-right" style="margin: 0px; width: 100%; color: white;"></i></div></div>
+
+                </div>
+
+                <div class="btn-group">
+
+                    <button onclick="editInfo()" class="btn edit-btn">
+                        Edit Info
+                    </button>
+
+                    <button onclick="logOut()" class="btn logout-btn">
+                        Logout
+                    </button>
+
+                    <button onclick="deleteUser()" class="btn delete-btn">
+                        Delete Account
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </nav>
+
+    <!-- MAIN -->
+
+    <section class="main">
+
+        <div class="welcome-card">
+
+            <h1>Welcome Back 👋</h1>
+
+            <p>
+                Your authentication system is now successfully connected
+                with MongoDB, JWT and Express.js.
+            </p>
+
+        </div>
+
+    </section>
+
+    <script src="./js/dashboard.js"></script>
+
+    <script>
+
+        const profileIcon = document.getElementById("profileIcon");
+        const dropdown = document.getElementById("dropdown");
+
+        profileIcon.addEventListener("click", () => {
+            dropdown.classList.toggle("active");
+        });
+
+        window.addEventListener("click", (e) => {
+
+            if (
+                !profileIcon.contains(e.target) &&
+                !dropdown.contains(e.target)
+            ) {
+                dropdown.classList.remove("active");
+            }
+
+        });
+
+    </script>
+
+</body>
+
+</html>
